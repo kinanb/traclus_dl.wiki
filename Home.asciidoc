@@ -7,9 +7,9 @@ English version follows....
 TraClus_DL est un programme qui permet d'identifier les corridors à partires des données origine-destination (lignes de désir), TraClus-DL est inspiré du programme Traclus (Clustering Trajectoire, publié par Lee et al en 2007).
 
 Les données d'entrées comprennent : 
-1)	Identification unique pour chaque ligne de désir (ID) as Natural number (ex. 1, 2, 3 1000, etc.) , 
-2)	Poids de la ligne de désir (FEX) ou un facteur de pondération. En cas d’absence d’un facteur de pondération la valeur (1) doit être utilisée as positive real number (ex. 1, 2, 2.5, 10.5, etc.);
-3)	Coordonnée x d’origine (x_o) as a real number (ex. 1523.45234, -1523.45234, etc.) ; 
+1)	Identification unique pour chaque ligne de désir (ID)   comme nombre Entier naturel (ex. 1, 2, 3 1000, etc.), 
+2)	Poids de la ligne de désir (FEX) ou un facteur de pondération. En cas d’absence d’un facteur de pondération la valeur (1) doit être utilisée comme nombre reél positif (ex. 1, 2, 2.5, 10.5, etc.);
+3)	Coordonnée x d’origine (x_o)  comme nombre réel (ex. 1523.45234, -1523.45234, etc.) ; 
 4)	Coordonnée y d’origine (x_o) as a real number ; 
 5)	Coordonnée x de destination (x-d) as a real number ;
 6)	 Coordonnée y de destination (y_d)as a real number  .
@@ -34,9 +34,9 @@ New version of TraClus-Dl, improved and error fixed
 input file :
 ID Weigth Xo Yo Xd Yd
 
-ID: a unique line identification or observation identification comme nombre Entier naturel (ex. 1, 2, 3 1000, etc.);
-Weigth : the representation of each observation in reality, in no such information nut 1 for all oservation comme nombre reél positif (ex. 1, 2, 2.5, 10.5, etc.);
-Xo : longitude of origin coordinate or x coordinate of the first point  comme nombre réel (ex. 1523.45234, -1523.45234, etc.);
+ID: a unique line identification or observation identification as Natural number (ex. 1, 2, 3 1000, etc.);
+Weigth : the representation of each observation in reality, in no such information nut 1 for all oservation as positive real number (ex. 1, 2, 2.5, 10.5, etc.);
+Xo : longitude of origin coordinate or x coordinate of the first point as a real number (ex. 1523.45234, -1523.45234, etc.);
 Yo : latitude origin coordinate or y coordinate of the first point comme nombre réel;
 Xy : longitude of destination coordinate or x coordinate of the end point comme nombre réel;
 Yy : latitude of destination coordinate or y coordinate of the end point comme nombre réel;
